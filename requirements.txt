@@ -1,0 +1,9 @@
+--find-links https://download.pytorch.org/whl/torch_stable.html
+numpy<2
+Flask==3.0.0
+gunicorn==21.2.0
+torch==2.1.0+cpu
+torchvision==0.16.0+cpu
+timm
+Pillow
+werkzeug
